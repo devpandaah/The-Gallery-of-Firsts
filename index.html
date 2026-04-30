@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gallery of Firsts</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP for smooth animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <!-- 3D Canvas -->
+    <div id="canvas-container"></div>
+
+    <!-- UI Layer -->
+    <div id="ui-layer">
+        <header id="main-header">
+            <h1>The Gallery of Firsts</h1>
+            <p>Drag to look around. Click on a glowing artifact to uncover its history.</p>
+            <p class="controls-hint">Use W, A, S, D to Walk</p>
+        </header>
+
+        <!-- Artifact Info Panel -->
+        <div id="info-modal" class="hidden">
+            <div class="glass-panel">
+                <button id="close-btn">&larr; Back to Gallery</button>
+                <div class="content-body">
+                    <img id="artifact-image" src="" alt="Portrait" class="artifact-portrait">
+                    <p class="subtitle" id="artifact-subtitle">THE ARTIFACT</p>
+                    <h2 id="artifact-title">Artifact Title</h2>
+                    <div class="divider"></div>
+                    <h3 id="artifact-name">Trailblazer Name</h3>
+                    <p id="artifact-desc">Description goes here.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Loading Overlay -->
+        <div id="loading-screen">
+            <div class="spinner"></div>
+            <p>Constructing Gallery...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
